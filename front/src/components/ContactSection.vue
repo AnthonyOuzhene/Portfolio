@@ -66,7 +66,7 @@ async function submit() {
                 type="text"
                 name="name"
                 autocomplete="name"
-                placeholder="Ada Lovelace"
+                placeholder="Votre nom"
                 :aria-invalid="!!errors.name"
                 aria-describedby="contact-name-error"
               />
@@ -81,7 +81,7 @@ async function submit() {
                 type="email"
                 name="email"
                 autocomplete="email"
-                placeholder="ada@exemple.fr"
+                placeholder="nom@exemple.fr"
                 :aria-invalid="!!errors.email"
                 aria-describedby="contact-email-error"
               />

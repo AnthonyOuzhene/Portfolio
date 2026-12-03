@@ -12,8 +12,9 @@ const links = [
   { to: { name: 'home', hash: '#competences' }, label: 'Compétences' },
   { to: { name: 'home', hash: '#projets' }, label: 'Projets' },
   { to: { name: 'home', hash: '#redaction' }, label: 'Rédaction' },
+  { to: { name: 'home', hash: '#contact' }, label: 'Contact' },
 ];
-const mobileLinks = [...links, { to: { name: 'home', hash: '#contact' }, label: 'Contact' }];
+const mobileLinks = links;
 
 const scrolled = ref(false);
 const open = ref(false);
@@ -69,9 +70,6 @@ watch(open, (isOpen) => document.body.style.setProperty('overflow', isOpen ? 'hi
             </RouterLink>
           </li>
         </ul>
-        <RouterLink :to="{ name: 'home', hash: '#contact' }" class="btn nav__cta">
-          Me contacter
-        </RouterLink>
       </nav>
 
       <div class="header__actions">
@@ -186,12 +184,12 @@ watch(open, (isOpen) => document.body.style.setProperty('overflow', isOpen ? 'hi
 
 .nav__list {
   display: flex;
-  gap: 28px;
+  gap: clamp(28px, 3vw, 44px); /* wider spacing on large screens */
 }
 
 .nav__link {
   position: relative;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   color: var(--muted);
   transition: color 0.2s;
 }
@@ -218,12 +216,6 @@ watch(open, (isOpen) => document.body.style.setProperty('overflow', isOpen ? 'hi
 .nav__link.is-active::after {
   transform: scaleX(1);
   transform-origin: left;
-}
-
-.nav__cta {
-  min-height: 42px;
-  padding: 0 20px;
-  font-size: 0.9rem;
 }
 
 .header__actions {
@@ -296,7 +288,7 @@ watch(open, (isOpen) => document.body.style.setProperty('overflow', isOpen ? 'hi
   }
 
   .header__actions {
-    margin-left: 16px;
+    margin-left: 32px;
   }
 
   .burger,

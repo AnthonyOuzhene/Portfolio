@@ -89,7 +89,7 @@ import AppIcon from '../components/AppIcon.vue';
             Voir mes projets
             <AppIcon name="arrow-right" />
           </RouterLink>
-          <RouterLink :to="{ name: 'home', hash: '#contact' }" class="btn btn--ghost">Me contacter</RouterLink>
+          <RouterLink :to="{ name: 'home', hash: '#contact' }" class="btn btn--ghost">Parlons de votre projet</RouterLink>
         </div>
       </div>
     </section>
