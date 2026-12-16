@@ -1,6 +1,20 @@
 {
-  "intro": "Développeur back-end de formation, j'ai commencé sur Symfony avant de me spécialiser sur les CMS, notamment Drupal. Un parcours varié, de l'atelier industriel au code, qui m'a donné une vision globale des projets digitaux : de la technique à la gestion de projet. Toujours en quête de nouveaux défis, je suis prêt à sortir de ma back cave (oui, je suis sociable !) pour rejoindre une équipe dynamique.",
+  "intro": "Développeur back-end de formation, j'ai commencé sur Symfony avant de me spécialiser sur les CMS, notamment Drupal. Un parcours varié, de l'atelier industriel au code, qui m'a donné une vision globale des projets digitaux : de la technique à la gestion de projet. Toujours en quête de nouveaux défis, je suis prêt à sortir de ma back cave (oui, je suis sociable !) pour donner vie à votre projet.",
   "experiences": [
+    {
+      "id": "freelance-dev",
+      "role": "Développeur web",
+      "company": "Micro-entrepreneur",
+      "period": "Janvier 2027 — aujourd'hui",
+      "current": true,
+      "freelance": true,
+      "highlights": [
+        "Création de sites web sur mesure, modernes et responsives : sites vitrines, boutiques en ligne, outils métier.",
+        "Accompagnement des clients de A à Z : recueil du besoin, conception, développement et mise en ligne.",
+        "Attention portée à la performance, à la sécurité, à l'accessibilité et au référencement (SEO / GEO)."
+      ],
+      "stack": ["WordPress", "Drupal", "Symfony", "Vue.js", "SEO / GEO"]
+    },
     {
       "id": "neoma",
       "role": "Développeur web back-end",

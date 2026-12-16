@@ -33,7 +33,7 @@ const embedJson = (data) => JSON.stringify(data).replace(/</g, '\\u003c');
 const absolute = (path) => `${SITE_URL}${path}`;
 
 // ---------- structured data (schema.org) ----------
-const currentJob = journey.experiences.find((xp) => xp.current);
+const currentJob = journey.experiences.find((xp) => xp.current && !xp.freelance);
 
 const person = {
   '@type': 'Person',

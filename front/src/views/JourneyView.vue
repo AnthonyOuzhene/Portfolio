@@ -36,7 +36,7 @@ import AppIcon from '../components/AppIcon.vue';
                 <h3 class="xp__role">{{ xp.role }}</h3>
                 <p v-if="xp.company" class="xp__company">{{ xp.company }}</p>
               </div>
-              <span v-if="xp.current" class="xp__badge"><span class="pulse" /> En poste</span>
+              <span v-if="xp.current" class="xp__badge"><span class="pulse" /> {{ xp.freelance ? 'En activité' : 'En poste' }}</span>
             </div>
             <ul class="xp__highlights">
               <li v-for="item in xp.highlights" :key="item">{{ item }}</li>
